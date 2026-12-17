@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<drawable app:symbolDisabledAlpha="0.3" app:symbolIconHeight="28.0dp" app:symbolIconSize="21.0dp" app:symbolIconWidth="28.0dp" app:symbolNormalAlpha="1.0" app:symbolPressedAlpha="0.5" app:symbolText="󰀂" app:symbolTintColor="@color/miuix_default_color_action_icon_tint_dark" class="miuix.theme.symbol.SymbolDrawable"
+  xmlns:app="http://schemas.android.com/apk/res-auto" />

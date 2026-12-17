@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <PreferenceCategory android:persistent="false" android:title="Hidden Settings">
+        <Preference android:title="Developer Options" android:title="Multiple Users" android:key="development_settings" android:summary="Use with caution, for advanced user" android:summary="Share your phone by adding new users. Each user has a personal space on your phone" android:fragment="com.android.settings.development.DevelopmentSettingsDashboardFragment">
+            <intent android:targetPackage="com.android.settings" android:targetClass="com.android.settings.Settings$UserSettingsActivity" />
+        </Preference>
+        <Preference android:title="Dual Apps" android:summary="Clone apps for use different user account">
+            <intent android:targetPackage="com.miui.securitycore" android:targetClass="com.miui.xspace.ui.activity.XSpaceSettingActivity" />
+        </Preference>
+    </PreferenceCategory>
+    <PreferenceCategory android:persistent="false" android:title="Connectivity" android:key="otherss">
+        <com.android.settingslib.miuisettings.preference.Preference android:title="Data saver" android:summary="Data Saver prevents some apps from sending or receiving data in the background">
+            <intent android:targetPackage="com.android.settings" android:action="android.intent.action.MAIN" android:targetClass="com.android.settings.Settings$DataSaverSummaryActivity" />
+        </com.android.settingslib.miuisettings.preference.Preference>
+        <com.android.settingslib.miuisettings.preference.ValuePreference android:title="Manage saved networks" android:key="saved_wifi" android:summary="AOSP saved WiFi networks">
+            <intent android:targetPackage="com.android.settings" android:action="android.intent.action.MAIN" android:targetClass="com.android.settings.Settings$SavedAccessPointsSettingsActivity" />
+        </com.android.settingslib.miuisettings.preference.ValuePreference>
+    </PreferenceCategory>
+</PreferenceScreen>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <PreferenceCategory android:layout="@layout/layout_about" />
+    <PreferenceCategory android:layout="@layout/layout_bottom" android:selectable="false" android:summary="@string/cos_about_description" />
+    <PreferenceCategory android:persistent="false" android:title="Developer">
+        <Preference android:title="Clasky_404" android:summary="Author and maintainer">
+            <intent android:action="android.intent.action.VIEW" android:data="https://t.me/Clasky_404" />
+        </Preference>
+        <Preference android:title="ClaskyOS Channel" android:summary="More information join channel">
+            <intent android:action="android.intent.action.VIEW" android:data="https://t.me/Clasky_spesn" />
+        </Preference>
+        <Preference android:title="Support" android:summary="Buy me a cup of coffee ☕">
+            <intent android:action="android.intent.action.VIEW" android:data="https://t.me/clasky_stuffs/7" />
+        </Preference>
+    </PreferenceCategory>
+</PreferenceScreen>

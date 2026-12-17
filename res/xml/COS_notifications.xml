@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <PreferenceCategory android:persistent="false" android:title="Other Notifications" android:key="notifications">
+        <XMiuiCheckBoxPreference android:title="Floating Notification" android:key="disable_headsup" android:defaultValue="false" android:summaryOn="Disable" android:summaryOff="Enable" />
+        <Preference android:title="Quick Replies" android:summary="Enable quick replies for some app in the notification (e.g Whatsapp, WeChat, QQ)">
+            <intent android:targetPackage="com.miui.securitycenter" android:targetClass="com.miui.gamebooster.ui.QuickReplySettingsActivity" />
+        </Preference>
+        <com.android.settingslib.miuisettings.preference.Preference android:title="Notification history" android:summary="Show recent and snoozed notifications">
+            <intent android:targetPackage="com.android.settings" android:targetClass="com.android.settings.notification.history.NotificationHistoryActivity" />
+        </com.android.settingslib.miuisettings.preference.Preference>
+        <com.android.settingslib.miuisettings.preference.Preference android:persistent="false" android:title="Beam for notifications" android:key="flash_notifications_preference" android:summary="Visualizes notification sound using camera flash &amp; screen" android:fragment="com.android.settings.accessibility.FlashNotificationsPreferenceFragment" app:controller="com.android.settings.accessibility.FlashNotificationsPreferenceController" default="false" />
+    </PreferenceCategory>
+</PreferenceScreen>

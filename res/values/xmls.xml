@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item type="xml" name="COS_dynamic_island" format="string">res/xml/COS_dynamic_island.xml</item>
+</resources>

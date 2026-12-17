@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <Preference android:title="Wi-Fi Icon" android:key="android.theme.customization.wifi_icon" android:summary="Change Your Style Wi-Fi" android:fragment="com.CosUI.settings.overlay.icon.wifi.WifiIcons" />
+    <Preference android:title="Mobile Data Icon" android:key="android.theme.customization.signal_icon" android:summary="Change Your Style Signal" android:fragment="com.CosUI.settings.overlay.icon.signal.SignalIcons" />
+    <Preference android:title="Battery Icon" android:summary="Change Your Style Battery" android:fragment="com.CosUI.settings.overlay.icon.battery.BatteryIcons" />
+    <Preference android:title="VoLTE Icon" android:key="android.theme.customization.volte_icon" android:summary="Change Your Style VoLTE" android:fragment="com.CosUI.settings.overlay.icon.volte.VolteIcons" />
+    <Preference android:title="VoWi-Fi Icon" android:key="android.theme.customization.vowifi_icon" android:summary="Change Your Style VoWi-Fi" android:fragment="com.CosUI.settings.overlay.icon.vowifi.VowifiIcons" />
+    <Preference android:title="Navigation Button Style" android:key="android.theme.customization.navbar" android:summary="Change Your Style Navbar" android:fragment="com.CosUI.settings.overlay.icon.navigation.NavigationIcons" />
+    <Preference android:title="Charging Animation Style" android:key="android.theme.customization.charging" android:summary="Change Your Style Charging Animation" android:fragment="com.CosUI.settings.overlay.icon.charge.ChargeAnimation" />
+    <Preference android:title="Notch Style" android:key="android.theme.customization.notch" android:summary="Change Your Notch Styles" android:fragment="mobx.settings.overlay.icon.notch.NotchIcons" />
+</PreferenceScreen>

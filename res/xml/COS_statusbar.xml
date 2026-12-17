@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <PreferenceCategory android:persistent="false" android:title="Configuration">
+        <MyXCheckBoxPreference android:title="Restart UI" android:summary="Switch toggle on to restart the systemui" intent="android.intent.action.TIMEZONE_CHANGED" />
+        <Preference android:title="Color Picker" android:summary="Change color monet based on wallpaper section">
+            <intent android:targetPackage="com.android.wallpaper" android:targetClass="com.android.customization.picker.CustomizationPickerActivity" />
+        </Preference>
+    </PreferenceCategory>
+    <PreferenceCategory android:persistent="false" android:title="Statusbar Icon">
+        <Preference android:title="Wi-Fi" android:key="android.theme.customization.wifi_icon" android:summary="Change Your Style Wi-Fi" android:fragment="com.CosUI.settings.overlay.icon.wifi.WifiIcons" />
+        <Preference android:title="Signal" android:key="android.theme.customization.signal_icon" android:summary="Change Your Style Signal" android:fragment="com.CosUI.settings.overlay.icon.signal.SignalIcons" />
+        <Preference android:title="Battery" android:summary="Change Your Style Battery" android:fragment="com.CosUI.settings.overlay.icon.battery.BatteryIcons" />
+    </PreferenceCategory>
+    <PreferenceCategory android:persistent="false" android:title="Mobile Data">
+        <MyXDropDownPreference app:entries="@array/custom_data_text_entries" android:title="Data Text style" android:key="custom_data_text_style" android:defaultValue="0" app:entryValues="@array/custom_data_text_values" />
+        <MyXCheckBoxPreference android:title="Confirm to take effect" intent="android.intent.action.TIMEZONE_CHANGED" />
+    </PreferenceCategory>
+    <PreferenceCategory android:title="Clock styles">
+        <MyXListPreference android:entries="@array/statusbar_style_entries" android:title="Background Clock Chip" android:key="statusbar_clock_style" android:summary="%s" android:defaultValue="0" android:entryValues="@array/statusbar_style_values" />
+        <XMiuiCheckBoxPreference android:title="Date &amp; time" android:key="change_clock_format" android:summary="Enable to see the options" android:defaultValue="false" intent="android.intent.action.TIME_TICK" />
+        <XdEditTextPreference android:title="Time format" android:key="clock_format" android:summary="%s" android:dependency="change_clock_format" android:defaultValue="HH:mm" intent="android.intent.action.TIME_TICK" />
+        <Preference android:title="Date &amp; day format" android:summary="yyyy - four-digit year(2023)\nyy - two-digit year(23)\nMMMM - long month(August)\nMMM - short month(Aug)\nMM - two-digit month(02、12)\nM - one-digit month(2、12)\ndd - two-digit day(02、23)\nd - one-digit day(2、23)\nE - short week(Sun)\nEEEE - long week(Sunday)\na - AM、PM\naa - Morning, Afternoon, Evening\nHH - 24-hour two-digit hour(09、14)\nH - 24-hour one-digit hour(9、14)\nhh - 12-hour two-digit hour(09、02)\nh - 12-hour one-digit hour(9、2)\nmm - two-digit minute(09)" android:dependency="change_clock_format" />
+    </PreferenceCategory>
+    <PreferenceCategory android:title="Animation">
+        <XMiuiListPreference android:entries="@array/listview_animation_entries" android:title="Listview animation" android:key="listview_animation" android:defaultValue="0" android:entryValues="@array/listview_animation_values" intent="my.settings.intent.listview_animation.CHANGE" />
+        <XMiuiListPreference android:entries="@array/listview_interpolator_entries" android:title="Listview interpolator" android:key="listview_interpolator" android:defaultValue="0" android:entryValues="@array/listview_interpolator_values" intent="my.settings.intent.listview_animation.CHANGE" />
+        <XMiuiSeekBarPreference android:title="Animation duration" android:key="listview_duration" android:defaultValue="300" enableSummary="true" max="1000" min="100" intent="my.settings.intent.listview_animation.CHANGE" />
+    </PreferenceCategory>
+</PreferenceScreen>

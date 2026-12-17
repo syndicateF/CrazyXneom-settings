@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:persistent="true" android:key="accessibility_settings_screen" settings:controller="com.android.settings.hyperosai.enhanced.EnhancedAiController"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:settings="http://schemas.android.com/apk/res-auto">
+    <PreferenceCategory android:key="ai_text" />
+    <PreferenceCategory android:key="ai_image" />
+    <PreferenceCategory android:key="ai_sound" />
+    <PreferenceCategory android:key="ai_other" />
+</PreferenceScreen>

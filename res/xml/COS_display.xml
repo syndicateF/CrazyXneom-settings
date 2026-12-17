@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <PreferenceCategory android:title="Display &amp; Text Settings">
+        <com.android.settingslib.miuisettings.preference.ValuePreference android:title="Extra dim" android:summary="Make your screen dimmer so it’s more comfortable to read">
+            <intent android:targetPackage="com.android.settings" android:action="android.intent.action.MAIN" android:targetClass="com.android.settings.Settings$ReduceBrightColorsSettingsActivity" />
+        </com.android.settingslib.miuisettings.preference.ValuePreference>
+        <Preference android:title="Display &amp; Text size" android:summary="Change view display &amp; text size">
+            <intent android:targetPackage="com.android.settings" android:targetClass="com.android.settings.Settings$TextReadingSettingsActivity" />
+        </Preference>
+        <com.android.settings.display.DensityPreference android:title="Screen DPI" android:key="density" />
+    </PreferenceCategory>
+    <PreferenceCategory android:title="App display settings">
+        <MyXDropDownPreference app:entries="@array/frame_costum_entries" android:title="Screenshot Frame Layout" android:key="anggara_spoofing_frame" android:defaultValue="spes" app:entryValues="@array/frame_costum_values" />
+        <Preference android:title="Screen Recorder" android:summary="Adjust screen resolution &amp; frame rate quality for record screen display">
+            <intent android:targetPackage="com.miui.screenrecorder" android:targetClass="com.miui.screenrecorder.activity.ScreenRecorderSettingActivity" />
+        </Preference>
+        <KouseiCheckBoxPreference android:title="Show Rotation Suggestions" android:key="show_rotation_suggestions" android:defaultValue="false" android:summaryOn="Enable" android:summaryOff="Disable" />
+        <XMiuiCheckBoxPreference android:title="Security Status" android:key="show_security_status" android:summary="Show Security Status on the settings page" android:defaultValue="false" />
+    </PreferenceCategory>
+    <PreferenceCategory android:persistent="false">
+        <XMiuiCheckBoxPreference android:title="Force Max FPS in all Apps" android:key="force_max_fps" android:summary="Enabling this might increase the battery consumption" android:defaultValue="false" />
+    </PreferenceCategory>
+    <PreferenceCategory android:title="About Phone Display">
+        <MyEditTextPreference android:title="Device Name Card" android:key="device_name_card" android:defaultValue="Redmi Note 10 Pro" />
+        <XMiuiCheckBoxPreference android:title="Device Info Specs" android:key="horizontal_specs" android:summary="Enable Horizontal Specs" android:defaultValue="false" />
+        <MyXCheckBoxPreference android:title="Gradient Logo in About Phone" android:key="lite_or_low_device" android:defaultValue="false" android:summaryOn="Enable" android:summaryOff="Disable (Enabling this requires advance texture)" />
+    </PreferenceCategory>
+</PreferenceScreen>

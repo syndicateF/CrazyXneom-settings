@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:settings="http://schemas.android.com/apk/res/com.android.settings" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <PreferenceCategory android:title="Fullscreen Clipboard Display">
+        <com.android.settingslib.miuisettings.preference.Preference android:title="Enhanced Keyboard" android:key="miui_bottom_manager" android:summary="Multifunctional Keyboard Option" android:fragment="com.android.settings.inputmethod.InputMethodFullScreenManager" />
+    </PreferenceCategory>
+    <PreferenceCategory android:title="Privacy Display">
+        <XMiuiCheckBoxPreference android:title="Disable Flag Secure" android:key="disable_flag_secure" android:summary="Allow Screenshot in restricted apps" android:defaultValue="false" />
+        <XMiuiCheckBoxPreference android:title="Disable Privacy Chip" android:key="disable_privacy_chip" android:summary="Disable the Camera, Mic &amp; Location privacy chip" android:defaultValue="false" />
+        <Preference android:title="Hide &amp; Lock App" android:summary="Set app lock &amp; hide icon from launcher (powered by Security Center)">
+            <intent android:targetPackage="com.miui.securitycenter" android:targetClass="com.miui.privacyapps.ui.PrivacyAppsManageActivity" />
+        </Preference>
+    </PreferenceCategory>
+    <PreferenceCategory android:title="Shortcut" android:key="special_feature_category">
+        <com.android.settingslib.miuisettings.preference.Preference android:title="@string/game_booster_title" android:key="game_booster" app:controller="com.android.settings.special.GameBoosterController">
+            <intent android:targetPackage="com.miui.securitycenter" android:targetClass="com.miui.gamebooster.ui.GameBoosterMainActivity" />
+        </com.android.settingslib.miuisettings.preference.Preference>
+        <com.android.settingslib.miuisettings.preference.Preference android:title="@string/beauty_fc_assistant" android:key="beauty_fc_assistant">
+            <intent android:targetPackage="com.miui.securitycenter" android:targetClass="com.miui.gamebooster.beauty.BeautySettingsActivity" />
+        </com.android.settingslib.miuisettings.preference.Preference>
+        <com.android.settingslib.miuisettings.preference.Preference android:title="@string/video_tool_box_title" android:key="video_tool_box" app:controller="com.android.settings.special.VideoToolBoxController">
+            <intent android:targetPackage="com.miui.securitycenter" android:action="com.miui.gamebooster.action.VIDEOBOX_SETTINGS" />
+        </com.android.settingslib.miuisettings.preference.Preference>
+        <com.android.settingslib.miuisettings.preference.Preference android:title="@string/oldman_mode_settings" android:key="easy_mode_pref" app:controller="com.android.settings.special.EasyModeController">
+            <intent android:action="com.xiaomi.action.ENTER_ELDERLY_MODE" />
+        </com.android.settingslib.miuisettings.preference.Preference>
+        <com.android.settingslib.miuisettings.preference.Preference android:title="@string/second_space" android:key="second_space" app:controller="com.android.settings.special.SecondSpaceController">
+            <intent android:targetPackage="com.miui.securitycore" android:targetClass="com.miui.securityspace.ui.activity.PrivateSpaceMainActivity" />
+        </com.android.settingslib.miuisettings.preference.Preference>
+        <com.android.settingslib.miuisettings.preference.Preference android:title="@string/external_ram_title" android:key="external_ram" android:fragment="com.android.settings.special.ExternalRamFragment" app:controller="com.android.settings.personal.ExternalRamEntryController" />
+    </PreferenceCategory>
+</PreferenceScreen>

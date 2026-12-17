@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/container" android:background="@drawable/cos_card" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="0.0dp" android:layout_marginBottom="3.0dp" android:fontFamily="mipro-medium" android:layout_marginHorizontal="16.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="?android:listPreferredItemHeight" android:paddingHorizontal="16.0dp">
+        <FrameLayout android:layout_gravity="center_vertical" android:id="@id/icon_frame" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="19.0dp">
+            <androidx.preference.internal.PreferenceImageView android:id="@android:id/icon" android:padding="1.5dp" android:layout_width="50.0dp" android:layout_height="50.0dp" app:layout_constraintWidth_min="52.5dp" />
+        </FrameLayout>
+        <RelativeLayout android:gravity="center" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginVertical="16.0dp">
+            <com.android.settings.device.MarqueeTextView android:textSize="19.0sp" android:textColor="?android:textColorPrimary" android:ellipsize="marquee" android:id="@android:id/title" android:fadingEdge="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:fontFamily="mipro-medium" />
+            <com.android.settings.device.MarqueeTextView android:textSize="14.0sp" android:textColor="?android:textColorPrimary" android:ellipsize="marquee" android:gravity="center" android:layout_gravity="center" android:id="@android:id/summary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_below="@android:id/title" android:fontFamily="mipro-medium" android:layout_alignStart="@android:id/title" />
+        </RelativeLayout>
+        <LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:id="@android:id/widget_frame" android:layout_width="wrap_content" android:layout_height="match_parent" android:fontFamily="mipro-medium" />
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:paddingLeft="26.0dp" android:layout_width="0.0dp" android:layout_height="0.0dp" android:minWidth="64.0dp" android:fontFamily="mipro-medium" />
+    </LinearLayout>
+</FrameLayout>

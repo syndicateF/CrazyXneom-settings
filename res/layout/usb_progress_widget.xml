@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <miuix.androidbasewidget.widget.ProgressBar android:layout_gravity="center" android:id="@id/progressbar1" android:layout_width="match_parent" android:layout_height="wrap_content" android:indeterminateTint="@color/usb_progress_widget_color" style="?progressBarStyleSmall"
+      xmlns:miuix="http://schemas.android.com/apk/res-auto" />
+</LinearLayout>

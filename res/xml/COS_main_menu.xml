@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/COS_Customizations"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <PreferenceCategory android:layout="@layout/layout_lab" />
+    <PreferenceCategory android:layout="@layout/layout_bottom" android:selectable="false" android:summary="@string/cos_lab_description" />
+    <PreferenceCategory android:persistent="false" android:title="Extra features" android:key="mods">
+        <Preference android:icon="@drawable/ic_COS_statusbar" android:title="@string/COS_statusbar" android:fragment="com.cos.settings.COSStatusBar" />
+    </PreferenceCategory>
+    <PreferenceCategory android:persistent="false">
+        <Preference android:icon="@drawable/ic_COS_notifications" android:title="@string/COS_notifications" android:fragment="com.cos.settings.COSNotification" />
+    </PreferenceCategory>
+    <PreferenceCategory android:persistent="false">
+        <Preference android:icon="@drawable/ic_COS_display" android:title="@string/COS_display" android:fragment="com.cos.settings.COSDisplay" />
+    </PreferenceCategory>
+    <PreferenceCategory android:persistent="false">
+        <Preference android:icon="@drawable/ic_COS_special" android:title="@string/COS_special" android:fragment="com.cos.settings.COSSpecial" />
+    </PreferenceCategory>
+    <PreferenceCategory android:persistent="false">
+        <Preference android:icon="@drawable/ic_COS_additional" android:title="@string/COS_additional_settings" android:fragment="com.cos.settings.COSAdditional" />
+    </PreferenceCategory>
+    <PreferenceCategory android:persistent="false" android:title="Made by Crazy X Neom" />
+</PreferenceScreen>
